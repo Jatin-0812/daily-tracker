@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Daily Tracker</title>
+</head>
+<body>
+  <h2>📝 Daily Tracker</h2>
+
+  <form method="POST">
+    <textarea name="note" rows="4" cols="50" required></textarea><br><br>
+    <button type="submit">Save Update</button>
+  </form>
+
+  <hr>
+
+  <h3>Previous Updates</h3>
+  <ul>
+    {% for u in updates %}
+      <li><b>{{ u[1] }}</b> — {{ u[2] }}</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
+
